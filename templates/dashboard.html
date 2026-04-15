@@ -1,0 +1,44 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="page-header">
+    <h1>IT Project Management Dashboard</h1>
+    <p>Track project execution, task progress, workload distribution, and delivery KPIs.</p>
+</div>
+
+<div id="kpiCards" class="kpi-grid"></div>
+
+<div class="charts-grid">
+    <div class="section">
+        <h2>Task Status Distribution</h2>
+        <div id="taskStatusChart" class="chart-box"></div>
+    </div>
+
+    <div class="section">
+        <h2>Tasks per Project</h2>
+        <div id="tasksPerProjectChart" class="chart-box"></div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Tasks per Assignee</h2>
+    <div id="tasksPerAssigneeChart" class="chart-box large-chart"></div>
+</div>
+
+<div class="section">
+    <h2>Overdue Tasks</h2>
+    <div id="overdueTasksGrid"></div>
+</div>
+
+<div class="section">
+    <h2>Projects Overview</h2>
+    <div id="projectsGrid"></div>
+</div>
+
+<div class="section">
+    <h2>Tasks Overview</h2>
+    <div id="tasksGrid"></div>
+</div>
+
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}

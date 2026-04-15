@@ -1,0 +1,51 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="page-header">
+    <h1>Reports & Export Center</h1>
+    <p>Generate KPI summaries, task status reports, and assignee workload reports.</p>
+</div>
+
+<div class="filters-row">
+    <div class="filter-card">
+        <h3>Start Date</h3>
+        <div id="reportStartDate"></div>
+    </div>
+
+    <div class="filter-card">
+        <h3>End Date</h3>
+        <div id="reportEndDate"></div>
+    </div>
+
+    <div class="filter-card filter-button-card">
+        <h3>Actions</h3>
+        <div id="loadReportsButton"></div>
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-header">
+        <h2>KPI Summary Report</h2>
+        <div id="exportKpiButton"></div>
+    </div>
+    <div id="kpiSummaryGrid"></div>
+</div>
+
+<div class="section">
+    <div class="section-header">
+        <h2>Task Status Report</h2>
+        <div id="exportTaskStatusButton"></div>
+    </div>
+    <div id="taskStatusGrid"></div>
+</div>
+
+<div class="section">
+    <div class="section-header">
+        <h2>Assignee Workload Report</h2>
+        <div id="exportAssigneeWorkloadButton"></div>
+    </div>
+    <div id="assigneeWorkloadGrid"></div>
+</div>
+
+<script src="{{ url_for('static', filename='js/reports.js') }}"></script>
+{% endblock %}
